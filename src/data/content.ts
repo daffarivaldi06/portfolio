@@ -48,7 +48,7 @@ export const content = {
       "I build web interfaces and backend APIs, with experience in deployment, business intelligence, and end-to-end delivery.",
     location: "Lille, France",
     origin: "originally from Jakarta, Indonesia",
-    email: "daffarivaldi06@gmail.com",
+    email: "hello@daffarivaldi.me",
     github: "https://github.com/daffarivaldi06",
     linkedin: "https://www.linkedin.com/in/daffaahmad06/",
   },

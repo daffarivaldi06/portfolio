@@ -116,7 +116,7 @@ To customize your portfolio text, experiences, projects, or links:
 - **Website:** [daffarivaldi.me](https://daffarivaldi.me/)
 - **GitHub:** [@daffarivaldi06](https://github.com/daffarivaldi06)
 - **LinkedIn:** [daffaahmad06](https://www.linkedin.com/in/daffaahmad06/)
-- **Email:** [daffarivaldi06@gmail.com](mailto:daffarivaldi06@gmail.com)
+- **Email:** [hello@daffarivaldi.me](mailto:hello@daffarivaldi.me)
 
 ---
 
