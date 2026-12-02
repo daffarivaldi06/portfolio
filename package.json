@@ -3,7 +3,7 @@
   "private": true,
   "version": "1.0.0",
   "type": "module",
-  "homepage": "https://daffarivaldi06.github.io/portfolio/",
+  "homepage": "https://daffarivaldi.me/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && cross-env TEMP=node_modules/.tmp TMP=node_modules/.tmp vite build",

@@ -1,6 +1,6 @@
 # Portfolio (localllm)
 
-Stack: Vite 5 + React 18 + TypeScript + Tailwind CSS 3 + `motion` (motion/react) + React Three Fiber / three.js. Deployed to GitHub Pages under `/portfolio/` via `npm run deploy`.
+Stack: Vite 5 + React 18 + TypeScript + Tailwind CSS 3 + `motion` (motion/react) + React Three Fiber / three.js. Deployed to GitHub Pages at the custom domain `daffarivaldi.me` via `npm run deploy`; `public/CNAME` must stay, or each deploy drops the domain.
 
 - **React 18 pins `@react-three/fiber` to v8**; v9 requires React 19.
 - **Motion tuning** lives in `src/components/motion/motionConfig.ts`; add new durations, distances and 3D settings there rather than inline.

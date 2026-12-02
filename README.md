@@ -1,6 +1,6 @@
 # Daffa Ahmad Rivaldi — Personal Portfolio 🚀
 
-[![Live Portfolio](https://img.shields.io/badge/Live%20Site-daffarivaldi06.github.io%2Fportfolio-blue?style=for-the-badge&logo=githubpages&logoColor=white)](https://daffarivaldi06.github.io/portfolio/)
+[![Live Portfolio](https://img.shields.io/badge/Live%20Site-daffarivaldi.me-blue?style=for-the-badge&logo=githubpages&logoColor=white)](https://daffarivaldi.me/)
 [![React](https://img.shields.io/badge/React%2018-61DAFB?style=for-the-badge&logo=react&logoColor=black)](https://reactjs.org/)
 [![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
 [![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)](https://vitejs.dev/)
@@ -8,7 +8,7 @@
 
 A modern, responsive, and minimalist developer portfolio showcasing experience, projects, skills, and education. Built with **React 18**, **TypeScript**, **Tailwind CSS**, and **Framer Motion**, powered by **Vite** for ultra-fast builds.
 
-🌐 **Live Demo:** [https://daffarivaldi06.github.io/portfolio/](https://daffarivaldi06.github.io/portfolio/)
+🌐 **Live Demo:** [https://daffarivaldi.me/](https://daffarivaldi.me/)
 
 ---
 
@@ -98,7 +98,7 @@ This command will:
 2. Push the bundled distribution folder to the `gh-pages` branch on GitHub.
 
 The live site will be updated at:  
-👉 **[https://daffarivaldi06.github.io/portfolio/](https://daffarivaldi06.github.io/portfolio/)**
+👉 **[https://daffarivaldi.me/](https://daffarivaldi.me/)**
 
 ---
 
@@ -113,7 +113,7 @@ To customize your portfolio text, experiences, projects, or links:
 
 ## 📬 Contact & Socials
 
-- **Website:** [daffarivaldi06.github.io/portfolio](https://daffarivaldi06.github.io/portfolio/)
+- **Website:** [daffarivaldi.me](https://daffarivaldi.me/)
 - **GitHub:** [@daffarivaldi06](https://github.com/daffarivaldi06)
 - **LinkedIn:** [daffaahmad06](https://www.linkedin.com/in/daffaahmad06/)
 - **Email:** [daffarivaldi06@gmail.com](mailto:daffarivaldi06@gmail.com)

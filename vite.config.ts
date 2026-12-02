@@ -1,8 +1,8 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
 
-// GitHub Pages: site lives at /portfolio/, so all built asset URLs must carry that base.
+// Served from the custom domain daffarivaldi.me, so assets live at the root.
 export default defineConfig({
-  base: "/portfolio/",
+  base: "/",
   plugins: [react()],
 });
